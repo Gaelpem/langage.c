@@ -1,0 +1,190 @@
+/* Conteneur principal */
+.crea {
+    position: relative;      
+    width: 320px;         
+    height: 480px;
+    overflow: hidden;        
+  }
+  
+  /* Le fond */
+  .background {
+    position: absolute;     
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;             
+  }
+  
+  /* Le contenu */
+  .container {
+    position: relative;     
+    z-index: 1;              
+    color: white;
+    height: 55%;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+   
+  }
+
+  .container div{
+    margin-bottom: 0.rem;
+  }
+
+  /* titre 1 */
+  .container  .titre1{
+   width: 100%;
+
+  }
+
+.titre1 img{
+    width: 60%; 
+    height: auto; 
+    margin: 0 auto; 
+}
+/* titre 2 */
+.container .titre2{
+    width: 100%;
+   
+}
+
+.titre2 img{
+    width: 45%; 
+    height: auto; 
+    margin: 0 auto; 
+}
+
+/* titre 3 */
+.container .titre3{
+    width: 100%;
+}
+
+.titre3 img{
+    width: 65%; 
+    height: auto; 
+    margin: 0 auto; 
+}
+/* titre 4*/
+.container .titre4{
+    margin-top: -3.5rem;
+    width: 100%;
+    opacity: 0; 
+    visibility: visible; 
+}
+
+.titre4 img{
+    width: 70%; 
+    height: auto; 
+    margin: 0 auto; 
+}
+/* titre 5 */
+
+.container .titre5{
+    width: 100%;
+    opacity: 0; 
+    visibility: visible, 
+}
+
+.titre5 img{
+    width: 70%; 
+    height: auto; 
+    margin: 0 auto; 
+}
+
+/* bouton */
+.cta {
+    position: absolute;
+    bottom: -45px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 85%;
+    background-color: transparent;
+    border: none;
+    z-index: 9999;
+    cursor: pointer;
+}
+
+.cta img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.cta img:last-child {
+    position: absolute;
+    bottom: -30px;
+    left: 0;
+    width: 100%;
+    z-index: 1;
+}
+
+.cta-text{
+    position: absolute; 
+    left: 50px;
+    top: 17px;
+    color : white; 
+    z-index: 99999;
+}
+
+.persos-container {
+
+   width: 100%;
+ 
+}
+  /* Les personnages */
+.perso1,
+.perso2,
+.perso3 {
+    position: absolute;
+    height: 100%;
+}
+
+.perso1 {
+    left: 0;        
+    z-index: 1;
+    width: 75%;
+}
+
+.perso2 {
+    z-index: 2;
+    left: 10%;
+    width: 70%;
+}
+
+.perso3 {
+    z-index: 3;
+    right: 0;   
+    width: 75%; 
+}
+
+.perso1 img,
+.perso2 img,
+.perso3 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    display: block;
+}
+
+/* mention légale */
+
+
+
+
+.mention_legale {
+    position: absolute;
+    
+    bottom: 10px;
+    display: flex;
+    justify-content: center;
+    width: 90%;
+    z-index: 999999;
+}
+
+.mention_legale img {
+    width: 60%;
+    height: auto;
+    display: block; 
+}

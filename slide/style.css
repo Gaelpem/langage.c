@@ -1,0 +1,114 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.container{
+    visibility: hidden;
+    position:relative; 
+    height:100vh;
+    width: 100vw;
+    overflow: hidden;
+    background-color: white;
+    transition: opacity 0.6s ease-in-out, visibility 0.6s ease-in-out; 
+
+}
+
+.container.open{
+    visibility: visible;
+    opacity: 1;
+}
+
+
+
+
+img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: opacity 0.3s;
+        user-select: none;
+}
+
+
+.img-preview{
+    position:absolute; 
+    top: 50%;
+    left:50%;
+    transform: translate(-50%, -50%);
+    width: 50%;
+    height: 75%;
+    overflow: hidden;
+
+}
+
+
+.img-preview img {
+    position:absolute; 
+    top:50%;
+    left:50%;
+    transform: translate(-50%, -50%);
+    width:100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.minimap{
+    position: absolute;
+    top: 88%;
+    height: 70px;
+    width: 100%;
+    left: 40rem;
+}
+.indicator{
+    position: absolute;
+    top: 0;
+    left: 0;
+    border: 1px solid rgb(168, 168, 168);
+    border-radius: 5px;
+    width: 80px;
+    height: 100%;
+    z-index: 2;
+}
+.items{
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    height: 100%;
+    width: 100%;
+    will-change: transform;
+    gap: 0px;
+}
+
+.item{
+    cursor: pointer;
+    width: 80px;
+    height: 100%;
+    padding: 5px ;
+}
+
+
+.before-img img{
+    position: fixed;
+    width: 100%;
+    max-width: 350px;
+    object-fit: contain;
+    left: 15rem;
+    cursor: pointer;
+}
+
+.before-img img:hover{
+    opacity: 0.7;
+}
+
+.croix{
+ position: absolute;
+font-size: 3rem;
+color: rgb(0, 0, 0);
+right: 15px;
+top: 20px;
+cursor: pointer;
+}
